@@ -15,6 +15,12 @@ Make sure to have [Go](https://go.dev/dl) installed, and that you have `$GOBIN` 
 go install codeberg.org/raphaeltannous/print-helper@latest
 ```
 
+After it is installed you can run the script using:
+
+```
+print-helper --help
+```
+
 ## License
 
 The project is under [MIT License](./LICENSE).
